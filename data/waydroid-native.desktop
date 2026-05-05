@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Waydroid Native
+GenericName=Android Apps as Native Windows
+Comment=Waydroid uygulamalarını yerel Linux pencereleri gibi yönet ve aç
+Exec=waydroid-native
+Icon=waydroid
+Terminal=false
+Categories=System;Utility;Settings;
+StartupNotify=true

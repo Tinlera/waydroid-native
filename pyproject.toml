@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "waydroid-native"
+version = "0.1.0"
+description = "Waydroid uygulamalarını yerel Linux pencereleri gibi çalıştırın, masaüstüne ekleyin, internet/kurulum sorunlarını otomatik çözün."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "GPL-3.0-or-later" }
+authors = [{ name = "waydroid-native" }]
+dependencies = [
+    "PyQt6>=6.5",
+]
+
+[project.scripts]
+waydroid-native = "waydroid_native.__main__:main"
+waydroid-native-cli = "waydroid_native.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["waydroid_native*"]
+
+[tool.setuptools.package-data]
+"waydroid_native" = ["data/*"]
